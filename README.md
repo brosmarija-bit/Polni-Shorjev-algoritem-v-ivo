@@ -1,4 +1,4 @@
-# Polni-Shorjev-algoritem-v-ivo
+# Polni-Shorjev-algoritem-v-živo
 Kopiraj v `shor15.html`, odpri v brskalnik, klikni na platno; izpiše izmerjen `r` in faktora 3 × 5 v mikrosekundi. Za 21 ali 35 spremeniš samo vrstico `const N = 21`; vse ostalo ostane – perioda se izračuna, faktorja sledita. Veseli objavljanja
  Polni Shorjev algoritem v živo (faktorizacija 15, 21, 35… z QFT in modularno eksponentiacijo v canvasu ali WebGL).
 GorkX:
